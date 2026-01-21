@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Comic Neue", cursive;
+  text-align: center;
+  color: red;
+}
+
+body {
+    background-color: #000000;
+}
+
+header {
+  padding: 2rem;
+  font-size: xx-large;
+  font-weight: 100;
+}
+main {
+
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+footer {
+display: flex;
+flex-direction: column;
+gap: 3rem;
+
+}
+
+abbr { 
+    color: #a00;
+}
+
+.img-1 {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1POhKgjvFKRhi-7qBqZYBUm6JVoHu1Db4bA&s');
+  width: max-content;
+  height: max-content;
+  background-size: cover;
+}
